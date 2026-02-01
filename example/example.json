@@ -1,0 +1,133 @@
+{
+    "name": "Candidate",
+    "email": "user@example.com",
+    "phone": "000-000-0000",
+    "website": "https://portfolio.example.com",
+    "skills": {
+        "languages": [
+            "Python",
+            "Java",
+            "C++",
+            "JavaScript"
+        ],
+        "tools": [
+            "Git",
+            "Docker",
+            "Linux",
+            "CI/CD"
+        ],
+        "databases": [
+            "MySQL",
+            "PostgreSQL",
+            "SQL"
+        ],
+        "web": [
+            "HTML",
+            "CSS",
+            "Node.js",
+            "REST APIs"
+        ],
+        "cloud": [
+            "AWS",
+            "Google Cloud"
+        ],
+        "core_concepts": [
+            "Data Structures",
+            "Algorithms",
+            "Object-Oriented Programming",
+            "System Design (Basics)"
+        ],
+        "soft_skills": [
+            "Communication",
+            "Teamwork",
+            "Problem Solving",
+            "Time Management"
+        ]
+    },
+    "experience": [
+        {
+            "company": "Technology Services Company",
+            "role": "Software Developer",
+            "location": "Austin, Texas, United States",
+            "start_date": "2023",
+            "end_date": "2024",
+            "description": [
+                "Worked on developing and maintaining web applications.",
+                "Wrote and tested code for new features and bug fixes.",
+                "Collaborated with team members on shared projects.",
+                "Used version control to manage code changes.",
+                "Helped troubleshoot basic production issues.",
+                "Wrote simple technical documentation."
+            ]
+        },
+        {
+            "company": "Product Development Studio",
+            "role": "Software Engineering Intern",
+            "location": "Seattle, Washington, United States",
+            "start_date": "2022",
+            "end_date": "2022",
+            "description": [
+                "Assisted in building basic application features.",
+                "Fixed minor bugs and improved existing code.",
+                "Worked with developers to complete assigned tasks.",
+                "Wrote small scripts to automate simple tasks.",
+                "Tested applications and reported issues.",
+                "Participated in team meetings and code reviews."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Accredited University",
+            "location": "Denver, Colorado, United States",
+            "degree": "Graduate Computer Science Coursework",
+            "start_year": "2024",
+            "end_year": "2025"
+        },
+        {
+            "institution": "Accredited Technical University",
+            "location": "San Diego, California, United States",
+            "degree": "Bachelor's in Computer Science",
+            "start_year": "2019",
+            "end_year": "2023"
+        }
+    ],
+    "projects": [
+        {
+            "name": "Personal Budget Tracker",
+            "description": [
+                "Created a simple application to track income and expenses.",
+                "Implemented basic data storage and monthly summaries."
+            ],
+            "technologies": [
+                "Python",
+                "SQLite"
+            ],
+            "link": null
+        },
+        {
+            "name": "To-Do List Web App",
+            "description": [
+                "Built a basic web app to add, edit, and delete daily tasks.",
+                "Used simple CRUD operations and local data persistence."
+            ],
+            "technologies": [
+                "JavaScript",
+                "HTML/CSS"
+            ],
+            "link": null
+        },
+        {
+            "name": "Weather Dashboard",
+            "description": [
+                "Developed a dashboard to display current weather data.",
+                "Fetched data from a public API and showed basic forecasts."
+            ],
+            "technologies": [
+                "JavaScript",
+                "REST API"
+            ],
+            "link": null
+        }
+    ]
+}
